@@ -19,4 +19,4 @@ Det som gick mindre bra att jag spenderar för mycket tid på att läsa vad olik
 
 ### Sammanfattning
 
-Jag har då gjort en egen version av en notepad som fungerar iallafall men har några negativa saker som jag får lära mig ifrån. Till exempel att inte spendera så mycket tid på allt annat och istället fråga om mer hjäl.
+Jag har då gjort en egen version av en notepad som fungerar iallafall men har några negativa saker som jag får lära mig ifrån. Till exempel att inte spendera så mycket tid på allt annat och istället fråga om mer hjälp.
